@@ -15,7 +15,7 @@ import { BreadcrumbListSchema, FAQPageSchema } from '@/lib/seo/schemas';
 
 const title = 'Nuxcall vs Aircall: Which Dialer Wins in 2026?';
 const description =
-  'Honest Nuxcall vs Aircall comparison: WhatsApp Business calling, AI auto-dialer, bulk SIM SMS, recording and pricing. See where Nuxcall outperforms Aircall.';
+  'Honest Nuxcall vs Aircall comparison: WhatsApp Business calling,bulk SIM SMS, recording and pricing. See where Nuxcall outperforms Aircall.';
 
 export const metadata: Metadata = {
   title,

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { FaWhatsapp } from 'react-icons/fa';
+import { FiPhoneCall } from 'react-icons/fi';
 
 import { BreadcrumbListSchema } from '@/lib/seo/schemas';
 
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'About Nuxcall — Multi-Channel Cloud Dialer',
     description:
-      'Why Nuxcall exists and the conviction behind a unified softphone for voice calls, WhatsApp Business, AI auto-dialer, bulk SMS and recording.',
+      'Why Nuxcall exists and the conviction behind a unified softphone for voice calls, WhatsApp Business,, bulk SMS and recording.',
     url: '/about',
   },
 };
