@@ -1,0 +1,4 @@
+# Deploy scripts must stay LF so they run correctly when checked out on the
+# Linux CI runner and shipped to the servers (CRLF would break the shebang).
+*.sh text eol=lf
+scripts/deploy/* text eol=lf

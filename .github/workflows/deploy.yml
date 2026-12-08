@@ -1,0 +1,79 @@
+name: Deploy (nuxcall PROD frontend)
+
+# Professional CI/CD for the PRODUCTION nuxcall.com frontend (Frontend-A).
+#   manual dispatch ONLY -> build on a clean CI runner (never the prod box) ->
+#   ship the Next.js standalone artifact -> atomic release swap + zero-downtime
+#   PM2 reload -> health check -> auto-rollback on failure.
+#
+# WHY manual-only (no push trigger): this is the LIVE prod frontend with real
+# users. Auto-deploying every push to main is not acceptable here — releases are
+# deliberate, supervised events. Trigger from the Actions tab -> "Run workflow".
+#
+# WRONG-SERVER SAFETY: this pipeline uses PROD_* secrets (distinct from the
+# reskin's DEPLOY_* secrets) and activate.sh refuses to run unless the box is
+# stamped '/opt/nuxcall-prod/.deploy-target' == "prod". The reskin build can
+# never land here and this build can never land on the reskin box.
+
+on:
+  workflow_dispatch: {}
+
+concurrency:
+  group: deploy-nuxcall-prod
+  cancel-in-progress: false # never interrupt an in-flight production deploy
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build (Next standalone)
+        # STANDALONE_BUILD=1 turns on `output: 'standalone'` (see next.config.ts);
+        # the manual on-box deploy path never sets it, so it is unaffected.
+        # Heap raised for the large prod app (matches the validated manual build).
+        env:
+          STANDALONE_BUILD: '1'
+          NODE_OPTIONS: '--max-old-space-size=4096'
+        run: npm run build
+
+      - name: Assemble standalone artifact
+        run: |
+          set -euo pipefail
+          cp -r .next/static .next/standalone/.next/static
+          if [ -d public ]; then cp -r public .next/standalone/public; fi
+          tar czf artifact.tgz -C .next/standalone .
+
+      - name: Configure SSH
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "${{ secrets.PROD_DEPLOY_SSH_KEY }}" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          ssh-keyscan -H "${{ secrets.PROD_DEPLOY_HOST }}" >> ~/.ssh/known_hosts 2>/dev/null
+
+      - name: Upload artifact + deploy scripts
+        env:
+          H: ${{ secrets.PROD_DEPLOY_HOST }}
+          U: ${{ secrets.PROD_DEPLOY_USER }}
+        run: |
+          set -euo pipefail
+          scp -i ~/.ssh/id_ed25519 artifact.tgz "$U@$H:/tmp/nuxcall-prod-${{ github.sha }}.tgz"
+          scp -i ~/.ssh/id_ed25519 scripts/deploy/activate.sh scripts/deploy/ecosystem.config.js "$U@$H:/tmp/"
+
+      - name: Activate release (swap + reload + healthcheck + rollback)
+        env:
+          H: ${{ secrets.PROD_DEPLOY_HOST }}
+          U: ${{ secrets.PROD_DEPLOY_USER }}
+        run: |
+          ssh -i ~/.ssh/id_ed25519 "$U@$H" \
+            "bash /tmp/activate.sh ${{ github.sha }}"
