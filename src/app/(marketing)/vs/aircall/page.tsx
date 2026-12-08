@@ -10,7 +10,7 @@ import {
   FiPhoneCall,
   FiX,
 } from 'react-icons/fi';
-import { HiSparkles } from 'react-icons/hi2';
+
 import { BreadcrumbListSchema, FAQPageSchema } from '@/lib/seo/schemas';
 
 const title = 'Nuxcall vs Aircall: Which Dialer Wins in 2026?';
@@ -65,12 +65,12 @@ const matrix: { feature: string; nuxcall: Verdict; aircall: Verdict; note?: stri
   { feature: 'WhatsApp Business messaging in same inbox', nuxcall: 'yes', aircall: 'no' },
   { feature: 'WhatsApp call recording', nuxcall: 'yes', aircall: 'no' },
   { feature: 'Bulk SIM-based SMS campaigns', nuxcall: 'yes', aircall: 'no' },
-  {
-    feature: 'Built-in AI auto-dialer',
-    nuxcall: 'yes',
-    aircall: 'partial',
-    note: 'Aircall has AI assistants but no auto-dialer',
-  },
+  // {
+  //   feature: 'Built-in AI auto-dialer',
+  //   nuxcall: 'yes',
+  //   aircall: 'partial',
+  //   note: 'Aircall has AI assistants but no auto-dialer',
+  // },
   { feature: 'Warm AI → human transfer', nuxcall: 'yes', aircall: 'no' },
   { feature: 'Compliance-grade call recording', nuxcall: 'yes', aircall: 'yes' },
   { feature: 'Searchable transcripts', nuxcall: 'yes', aircall: 'partial' },
@@ -85,12 +85,12 @@ const reasons = [
     title: 'WhatsApp is a first-class channel',
     body: 'Aircall does not natively support WhatsApp Business calling or messaging. Customers expecting to reach you on WhatsApp simply cannot. Nuxcall handles inbound + outbound WA calls and two-way messaging from the same softphone as your call traffic — no third-party plug-in required.',
   },
-  {
-    icon: HiSparkles,
-    accent: 'from-[#8b5cf6] to-[#6d28d9]',
-    title: 'A real AI auto-dialer, not just an assistant',
-    body: 'Aircall ships AI assistants that summarise calls and surface insights. Useful, but they do not pick up the phone. Nuxcall includes a fully functional AI auto-dialer that runs your list, qualifies in real time, and warm-transfers ready buyers to a human agent.',
-  },
+  // {
+  //   icon: HiSparkles,
+  //   accent: 'from-[#8b5cf6] to-[#6d28d9]',
+  //   title: 'A real AI auto-dialer, not just an assistant',
+  //   body: 'Aircall ships AI assistants that summarise calls and surface insights. Useful, but they do not pick up the phone. Nuxcall includes a fully functional AI auto-dialer that runs your list, qualifies in real time, and warm-transfers ready buyers to a human agent.',
+  // },
   {
     icon: FiMessageSquare,
     accent: 'from-amber-500 to-amber-600',
@@ -114,7 +114,7 @@ const reasons = [
 const faqItems = [
   {
     q: 'Is Nuxcall a drop-in Aircall replacement?',
-    a: 'For voice-only teams, yes — Nuxcall covers the same calling capabilities with parity on call recording, IVR, queues and CRM integrations. The bigger reason teams switch is the channels Aircall does not have: WhatsApp Business calling, bulk SMS, and a real AI auto-dialer.',
+    a: 'For voice-only teams, yes — Nuxcall covers the same calling capabilities with parity on call recording, IVR, queues and CRM integrations. The bigger reason teams switch is the channels Aircall does not have: WhatsApp Business calling, bulk SMS, ',
   },
   {
     q: 'How does Nuxcall pricing compare to Aircall?',
@@ -155,10 +155,10 @@ export default function NuxcallVsAircallPage() {
             </span>
             ?
           </h1>
-          <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-slate-600 dark:text-slate-300">
+          {/* <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-slate-600 dark:text-slate-300">
             Both run modern voice calls. Only one runs WhatsApp Business calling, bulk SMS
             campaigns, and a real AI auto-dialer in the same softphone. Here is the honest matrix.
-          </p>
+          </p> */}
           <div className="mt-7 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Link
               href="/signup/start"

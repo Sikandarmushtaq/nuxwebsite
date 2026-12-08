@@ -24,7 +24,7 @@ interface Item {
 const items: Item[] = [
   { icon: FiPhoneCall, text: 'Voice calls', color: 'text-[var(--primary-600)]' },
   { icon: FaWhatsapp, text: 'WhatsApp Business', color: 'text-[#128c7e] dark:text-[#25D366]' },
-  { icon: HiSparkles, text: 'AI auto-dialer', color: 'text-[#7c3aed] dark:text-[#a78bfa]' },
+  { icon: HiSparkles, text: 'AI agent', color: 'text-[#7c3aed] dark:text-[#a78bfa]' },
   { icon: FiMic, text: 'Compliance recording', color: 'text-[var(--accent-600)]' },
   { icon: FiMessageSquare, text: 'Bulk SIM SMS', color: 'text-amber-600 dark:text-amber-400' },
   { icon: FiZap, text: '<200ms call setup', color: 'text-[var(--primary-600)]' },

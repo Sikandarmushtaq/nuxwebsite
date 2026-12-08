@@ -106,14 +106,14 @@ export default function AIAutoDialerPage() {
               <div className="w-16 h-16 rounded-full bg-amber-500/10 flex items-center justify-center mx-auto mb-5">
                 <FiShield className="h-8 w-8 text-amber-500" />
               </div>
-              <h3 className="text-lg font-semibold mb-2">AI Auto-Dialer Not Enabled</h3>
+              {/* <h3 className="text-lg font-semibold mb-2">AI Auto-Dialer Not Enabled</h3> */}
               <p className="text-sm text-muted-foreground mb-2">
                 Your phone number hasn&apos;t been set up for AI calling yet.
               </p>
-              <p className="text-xs text-muted-foreground">
+              {/* <p className="text-xs text-muted-foreground">
                 Contact your administrator to enable the AI Auto-Dialer for your account and import
                 your number to the voice platform.
-              </p>
+              </p> */}
             </CardContent>
           </Card>
         </div>
@@ -127,7 +127,7 @@ export default function AIAutoDialerPage() {
         {/* Header */}
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div className="min-w-0">
-            <h1 className="text-2xl font-bold">AI Auto-Dialer</h1>
+            {/* <h1 className="text-2xl font-bold">AI Auto-Dialer</h1> */}
             <p className="text-sm text-muted-foreground mt-1">
               Manage AI-powered outbound calling campaigns
             </p>

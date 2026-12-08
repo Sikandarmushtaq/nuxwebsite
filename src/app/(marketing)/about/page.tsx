@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { FaWhatsapp } from 'react-icons/fa';
-import { FiCpu, FiMic, FiPhoneCall } from 'react-icons/fi';
+
 import { BreadcrumbListSchema } from '@/lib/seo/schemas';
 
 export const metadata: Metadata = {
@@ -30,18 +30,18 @@ const beliefs = [
     title: 'WhatsApp is where the answer happens.',
     body: 'Customers are 5–10× more likely to answer a WhatsApp call than an unknown number. Treat WhatsApp as a first-class channel, not a bolt-on.',
   },
-  {
-    icon: FiCpu,
-    accent: 'from-[#8b5cf6] to-[#6d28d9]',
-    title: 'AI is a tool, not a replacement.',
-    body: 'Our AI auto-dialer qualifies leads in real time, then warm-transfers to a human the moment intent shows up. Humans close. AI saves their time.',
-  },
-  {
-    icon: FiMic,
-    accent: 'from-[var(--accent-500)] to-[var(--accent-600)]',
-    title: 'Recording isn’t optional.',
-    body: 'Coaching, compliance, dispute resolution. Every conversation across every channel — searchable, encrypted, retained on your terms.',
-  },
+  // {
+  //   icon: FiCpu,
+  //   accent: 'from-[#8b5cf6] to-[#6d28d9]',
+  //   title: 'AI is a tool, not a replacement.',
+  //   body: 'Our AI auto-dialer qualifies leads in real time, then warm-transfers to a human the moment intent shows up. Humans close. AI saves their time.',
+  // },
+  // {
+  //   icon: FiMic,
+  //   accent: 'from-[var(--accent-500)] to-[var(--accent-600)]',
+  //   title: 'Recording isn’t optional.',
+  //   body: 'Coaching, compliance, dispute resolution. Every conversation across every channel — searchable, encrypted, retained on your terms.',
+  // },
 ];
 
 export default function AboutPage() {

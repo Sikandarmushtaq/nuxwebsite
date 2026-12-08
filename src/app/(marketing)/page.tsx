@@ -23,12 +23,12 @@ import { FAQPageSchema, SoftwareApplicationSchema } from '@/lib/seo/schemas';
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://nuxcall.com';
 const title = 'Nuxcall: AI Dialer, WhatsApp Calling & Bulk SMS Softphone';
 const description =
-  'Nuxcall is the all-in-one cloud softphone for sales: voice calls, WhatsApp Business calling, AI auto-dialer, bulk SMS campaigns and call recording.';
+  'Nuxcall is the all-in-one cloud softphone for sales: voice calls, WhatsApp Business calling, AI agent, bulk SMS campaigns and call recording.';
 const keywords = [
   'cloud dialer',
   'voip dialer',
   'softphone',
-  'ai auto dialer',
+  'ai agent',
   'whatsapp business calling',
   'whatsapp business api',
   'bulk sms software',

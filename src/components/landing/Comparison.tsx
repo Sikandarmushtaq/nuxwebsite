@@ -44,7 +44,7 @@ const rows: Row[] = [
     googlevoice: 'no',
   },
   {
-    feature: 'Built-in AI auto-dialer',
+    feature: 'Built-in AI agent',
     nuxcall: 'yes',
     twilio: 'no',
     ringcentral: 'no',

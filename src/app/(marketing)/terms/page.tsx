@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Terms of Service | Nuxcall Dialer',
     description:
-      'Acceptable use, billing, WhatsApp Business Platform & Meta compliance, AI auto-dialer compliance, recording laws, white-label and termination rules for the Nuxcall multi-channel dialer.',
+      'Acceptable use, billing, WhatsApp Business Platform & Meta compliance, recording laws, white-label and termination rules for the Nuxcall multi-channel dialer.',
     url: '/terms',
   },
 };
@@ -29,7 +29,7 @@ const sections = [
     id: 'service',
     title: '2. Description of service',
     body: [
-      'Nuxcall provides a multi-channel dialer that includes voice calls, WhatsApp Business calls and messaging, bulk SIM-based SMS campaigns, an AI auto-dialer, and call recording. Specific features depend on your subscription plan.',
+      'Nuxcall provides a multi-channel dialer that includes voice calls, WhatsApp Business calls and messaging, bulk SIM-based SMS campaigns, , and call recording. Specific features depend on your subscription plan.',
       'Nuxcall is a Meta Tech Provider and enables you to connect and operate your own WhatsApp Business Account through the WhatsApp Business Platform (see Section 3).',
       'We may add, modify, or remove features over time. Material changes that reduce functionality will be communicated in advance.',
     ],
@@ -60,7 +60,7 @@ const sections = [
     body: [
       'You will not use the Service to: send unsolicited communications in violation of applicable law (TCPA, CAN-SPAM, CASL, equivalent local laws); record calls without the consent required by your jurisdiction; impersonate any person or entity; reverse engineer or attempt to extract source code; circumvent rate limits, billing controls, or security measures.',
       'WhatsApp messaging must comply with the WhatsApp Business Messaging Policy and the Meta Commerce Policy, including obtaining the recipient opt-in required by Meta and applicable law. You will not send spam, prohibited goods/services, or content that violates Meta&rsquo;s policies.',
-      'AI auto-dialer use must comply with all applicable telemarketing, robocall, and AI-disclosure laws. Where required, you must disclose to the called party that they are speaking with an AI.',
+      
       'We reserve the right to suspend or terminate accounts that violate this section.',
     ],
   },

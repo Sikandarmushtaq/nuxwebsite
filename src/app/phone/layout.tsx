@@ -71,7 +71,6 @@ const userNavItems: NavItem[] = [
   { label: 'Contacts', href: '/phone/contacts', icon: <FiUsers className="w-5 h-5" /> },
   { label: 'Voicemail', href: '/phone/voicemail', icon: <FiVoicemail className="w-5 h-5" /> },
   { label: 'Recordings', href: '/phone/recordings', icon: <FiDisc className="w-5 h-5" /> },
-  { label: 'AI Auto-Dialer', href: '/phone/auto-dialer', icon: <FiZap className="w-5 h-5" /> },
   { label: 'Bulk SMS', href: '/phone/bulk-sms', icon: <FiSend className="w-5 h-5" /> },
   { label: 'Settings', href: '/phone/settings', icon: <FiSettings className="w-5 h-5" /> },
   { label: 'Support', href: '/phone/support', icon: <FiHelpCircle className="w-5 h-5" /> },
@@ -86,7 +85,7 @@ const GATED_ROUTES: Array<{ prefix: string; module: string; feature: string }> =
   { prefix: '/phone/whatsapp', module: 'whatsapp', feature: 'WhatsApp' },
   { prefix: '/phone/messages', module: 'sms', feature: 'Messages' },
   { prefix: '/phone/bulk-sms', module: 'sms', feature: 'Bulk SMS' },
-  { prefix: '/phone/auto-dialer', module: 'autodialer', feature: 'AI Auto-Dialer' },
+
   { prefix: '/phone/recordings', module: 'recordings', feature: 'Recordings' },
 ];
 

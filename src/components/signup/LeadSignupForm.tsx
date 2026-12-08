@@ -43,11 +43,11 @@ const FEATURES: Array<{ key: string; label: string; description: string }> = [
     description: 'Chat with customers on WhatsApp',
   },
   { key: 'whatsapp_calls', label: 'WhatsApp Calls', description: 'Voice calls over WhatsApp' },
-  {
-    key: 'ai_auto_dialer',
-    label: 'AI Auto-Dialer',
-    description: 'Automated AI outbound campaigns',
-  },
+  // {
+  //   key: 'ai_auto_dialer',
+  //   label: 'AI Auto-Dialer',
+  //   description: 'Automated AI outbound campaigns',
+  // },
   { key: 'bulk_sms', label: 'Bulk SMS', description: 'Mass text campaigns' },
 ];
 

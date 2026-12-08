@@ -59,7 +59,7 @@ export default function CTA() {
               </span>
             </h2>
             <p className="max-w-2xl text-base text-white/85 sm:text-lg">
-              Spin up calls, WhatsApp Business, and the AI auto-dialer in days &mdash; not months.
+              Spin up calls, WhatsApp Business, and the AI agent in days &mdash; not months.
               Built for revenue teams that can&apos;t afford to miss a conversation.
             </p>
             <div className="flex w-full flex-col gap-4 sm:w-auto sm:flex-row">

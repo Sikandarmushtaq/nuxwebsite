@@ -298,8 +298,8 @@ export default function Hero() {
             transition={{ duration: 0.6, ease: 'easeOut', delay: 0.7 }}
             className="max-w-xl text-lg text-slate-600 dark:text-slate-300 sm:text-xl"
           >
-            Voice calls. WhatsApp Business calls, messages, and recordings. A fully functional AI
-            auto-dialer that qualifies leads and warm-transfers to a human. All in one softphone.
+            Voice calls. WhatsApp Business calls, messages, and recordings. A fully functional AI agent
+            that qualifies leads and warm-transfers to a human. All in one softphone.
           </motion.p>
 
           <motion.div
@@ -346,7 +346,7 @@ export default function Hero() {
                 color: 'text-[#128c7e] dark:text-[#25D366] border-[#25D366]/40 bg-[#25D366]/5',
               },
               {
-                label: 'AI Auto-Dialer',
+                // label: 'AI Agent',
                 color: 'text-[#7c3aed] dark:text-[#a78bfa] border-[#8b5cf6]/40 bg-[#8b5cf6]/5',
               },
               {

@@ -38,7 +38,7 @@ export function OrganizationSchema() {
         url: SITE_URL,
         logo: `${SITE_URL}/icon`,
         description:
-          'Multi-channel cloud dialer combining SIP voice, WhatsApp Business, AI auto-dialer, bulk SMS and call recording in one softphone.',
+          'Multi-channel cloud dialer combining SIP voice, WhatsApp Business, AI agent, bulk SMS and call recording in one softphone.',
         foundingDate: '2024',
         sameAs: [
           'https://instagram.com/bitnextechnologies',
@@ -103,13 +103,13 @@ export function SoftwareApplicationSchema() {
         operatingSystem: 'Web, iOS, Android',
         url: SITE_URL,
         description:
-          'Multi-channel cloud dialer for revenue teams. SIP voice, WhatsApp Business calling and messaging, AI auto-dialer, bulk SIM SMS campaigns and compliance-grade call recording — all in one softphone.',
+          'Multi-channel cloud dialer for revenue teams. SIP voice, WhatsApp Business calling and messaging, AI agent, bulk SIM SMS campaigns and compliance-grade call recording — all in one softphone.',
         publisher: { '@id': `${SITE_URL}/#organization` },
         featureList: [
           'SIP voice trunking',
           'WhatsApp Business calling',
           'WhatsApp Business messaging',
-          'AI auto-dialer with warm transfer',
+          'AI agent with warm transfer',
           'Bulk SIM-based SMS campaigns',
           'Compliance-grade call recording with searchable transcripts',
           'Multi-tenant organization isolation',

@@ -23,7 +23,7 @@ export const faqItems: FAQItem[] = [
     a: 'You upload (or sync from CRM) a contact list, write your message, set send rate and active SIMs, and Nuxcall handles the rest. Bulk SIM-based delivery means no shortcode rentals or A2P markup, and you get real-time delivery state plus opt-out handling out of the box.',
   },
   {
-    q: 'How long does it take to spin up the AI auto-dialer?',
+    q: 'How long does it take to spin up the AI agent?',
     a: 'A new AI agent takes about 10 minutes to configure: pick a voice, drop in your script, set the qualification questions, set calling hours and concurrency. You can be running a campaign the same day. Powered by best-in-class natural voice AI.',
   },
   {
@@ -32,7 +32,7 @@ export const faqItems: FAQItem[] = [
   },
   {
     q: 'What happens if a channel goes down?',
-    a: 'Each channel fails independently. Voice runs on a high-availability SIP stack with automatic carrier failover. WhatsApp falls back to messaging if calling is degraded. The AI auto-dialer pauses campaigns and resumes on recovery — no calls are lost mid-flight.',
+    a: 'Each channel fails independently. Voice runs on a high-availability SIP stack with automatic carrier failover. WhatsApp falls back to messaging if calling is degraded. The AI agent pauses campaigns and resumes on recovery — no calls are lost mid-flight.',
   },
   {
     q: 'Can I white-label it for my clients?',

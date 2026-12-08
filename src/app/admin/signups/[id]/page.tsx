@@ -93,7 +93,7 @@ const FEATURE_LABELS: Record<string, string> = {
   voicemail: 'Voicemail',
   whatsapp_messaging: 'WhatsApp Messaging',
   whatsapp_calls: 'WhatsApp Calls',
-  ai_auto_dialer: 'AI Auto-Dialer',
+  // ai_auto_dialer: 'AI Auto-Dialer',
   bulk_sms: 'Bulk SMS',
 };
 

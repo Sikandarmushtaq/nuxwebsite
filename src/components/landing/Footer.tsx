@@ -62,7 +62,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-slate-600 dark:text-slate-400">
-              The professional dialer for revenue teams. Calls, WhatsApp Business, AI auto-dialer
+              The professional dialer for revenue teams. Calls, WhatsApp Business, AI agent
               and compliance recording — all in one softphone.
             </p>
             <div className="mt-5 flex items-center gap-2">
